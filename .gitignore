@@ -1,0 +1,30 @@
+# Dataset — too large to commit (~4 GB)
+data/
+
+# Trained model weights
+outputs/saved_models/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Misc
+*.log
+prompts.txt
